@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>Barbearia de Fulano — Ouro Branco, RN</title>
+<meta name="description" content="Barbearia de Fulano em Ouro Branco – RN. Corte masculino, barba, degradê e mais. Agende seu horário pelo WhatsApp.">
+<meta property="og:title" content="Barbearia de Fulano — Ouro Branco, RN">
+<meta property="og:description" content="Corte, barba e acabamento com estilo e precisão. Agende pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=80">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23090909'/%3E%3Ctext x='50' y='68' font-size='58' text-anchor='middle' fill='%23c9a45c' font-family='Georgia'%3EF%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BarberShop","name":"Barbearia de Fulano","telephone":"+55 84 98765-3435","address":{"@type":"PostalAddress","streetAddress":"Rua João José da Costa, 33","addressLocality":"Ouro Branco","addressRegion":"RN","addressCountry":"BR"}}
+</script>
+<style>
+:root{--bg:#090909;--panel:#121212;--gold:#c9a45c;--gold2:#e7cc8a;--text:#f5f1e8;--muted:#aaa49a;--line:#29251e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.container{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.92);backdrop-filter:blur(12px);border-bottom:1px solid #29231a}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:Georgia,serif;font-size:1.3rem;letter-spacing:2px;color:var(--gold2);line-height:1.2}
+.logo span{display:block;font:.6rem Arial;letter-spacing:4px;color:var(--muted);text-align:center;text-transform:uppercase}
+nav{display:flex;gap:26px;font-size:.88rem;color:#ddd;align-items:center}
+nav a:hover{color:var(--gold2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#100e09;padding:13px 21px;border-radius:3px;font:700 .9rem Arial;letter-spacing:.5px;transition:.2s;border:1px solid var(--gold);cursor:pointer}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn.outline{background:transparent;color:var(--gold2)}
+.btn.outline:hover{background:rgba(201,164,92,.12)}
+.btn.small{padding:9px 16px}
+.hero{min-height:640px;display:flex;align-items:center;position:relative;overflow:hidden;background:#120e07}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% center;z-index:0}
+.hero:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.96),rgba(0,0,0,.72) 52%,rgba(0,0,0,.12))}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at 75% 50%,transparent 0%,rgba(0,0,0,.3) 65%)}
+.hero-content{position:relative;z-index:2;max-width:650px;padding:90px 0}
+.eyebrow{color:var(--gold2);letter-spacing:3px;font-size:.75rem;font-weight:bold;text-transform:uppercase}
+h1{font:clamp(2.8rem,7vw,5.6rem)/1 Georgia,serif;margin:22px 0}
+h1 em,h2 em{color:var(--gold2);font-style:normal}
+.hero p{color:#c5c0b8;max-width:480px;margin-bottom:30px;font-size:1.05rem}
+.actions{display:flex;gap:13px;flex-wrap:wrap}
+.hero-info{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:.85rem}
+.hero-info b{color:var(--gold2);font-weight:normal}
+section{padding:88px 0}
+.section-head{text-align:center;margin-bottom:42px}
+.section-head .eyebrow{margin-bottom:10px}
+h2{font:clamp(1.9rem,4vw,3rem)/1.15 Georgia,serif}
+.section-head p{color:var(--muted);margin:12px auto 0;max-width:560px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-media{position:relative;padding-bottom:34px}
+.about-photo{display:block;width:100%;height:440px;object-fit:cover;border:1px solid #4c3b20;background:#1a1409}
+.about-inset{position:absolute;right:-18px;bottom:0;width:46%;height:180px;object-fit:cover;border:4px solid var(--bg);outline:1px solid var(--gold);background:#1a1409}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split-img{display:block;width:100%;height:100%;min-height:440px;object-fit:cover;border:1px solid #4c3b20;background:#1a1409}
+.split-img.right{order:2}
+.about-copy p{color:var(--muted);margin:18px 0}
+.gold-line{width:65px;height:2px;background:var(--gold);margin:20px 0}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.pillars div{border-left:2px solid var(--gold);padding-left:12px;font-size:.85rem;color:var(--muted)}
+.pillars strong{display:block;color:var(--text);font:1rem Georgia}
+.services{background:#0f0f0f}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.service{background:var(--panel);border:1px solid var(--line);padding:27px 24px;transition:.2s;display:flex;flex-direction:column}
+.service:hover{border-color:var(--gold);transform:translateY(-4px)}
+.service h3{font:1.35rem Georgia;margin-bottom:8px;color:var(--gold2)}
+.service p{color:var(--muted);font-size:.9rem;flex:1}
+.service-foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:10px;border-top:1px solid var(--line);padding-top:16px}
+.price{color:var(--text);font:bold 1.3rem Georgia}
+.service a.link{color:var(--gold2);font-size:.85rem;border-bottom:1px solid var(--gold)}
+.price-note{text-align:center;color:var(--muted);font-size:.82rem;margin-top:22px}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:26px}
+.tab{background:transparent;border:1px solid #4c3b20;color:var(--muted);padding:9px 18px;border-radius:30px;font:.85rem Arial;cursor:pointer;transition:.2s}
+.tab:hover{color:var(--gold2)}
+.tab[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#100e09;font-weight:bold}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.gallery-grid button{position:relative;border:0;background:#000;padding:0;cursor:zoom-in;overflow:hidden}
+.gallery-grid img{width:100%;height:290px;object-fit:cover;filter:saturate(.8);transition:.3s;display:block}
+.gallery-grid button:hover img{filter:saturate(1);transform:scale(1.04)}
+.gallery-grid span{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 11px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:var(--gold2);font-size:.82rem;text-align:left}
+.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.95);display:none;flex-direction:column;align-items:center;justify-content:center;z-index:50;padding:20px;gap:12px}
+.lightbox.open{display:flex}
+.lightbox img{max-width:100%;max-height:78vh;border:1px solid var(--gold)}
+.lightbox p{color:var(--muted);font-size:.9rem;text-align:center}
+.lb-btn{position:absolute;background:var(--gold);color:#100e09;border:0;width:46px;height:46px;border-radius:50%;font-size:1.5rem;cursor:pointer}
+.lb-close{top:16px;right:16px}.lb-prev{left:14px;top:50%}.lb-next{right:14px;top:50%}
+.hours-card{max-width:600px;margin:auto;background:var(--panel);border:1px solid var(--line);padding:10px 28px 28px}
+.status{display:flex;justify-content:center;margin:-16px 0 24px}
+.status span{background:#0b0b0b;border:1px solid #4c3b20;border-radius:30px;padding:6px 16px;font-size:.82rem;color:var(--gold2)}
+.status span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#777;margin-right:8px}
+.status .on:before{background:#4cc46a}
+.hours-row{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+.hours-row.today{color:var(--text);border-bottom-color:var(--gold)}
+.hours-row.today b{color:var(--gold2)}
+.hours-row .closed{color:#777}
+.hours-card .btn{width:100%;margin-top:24px}
+.booking{background:linear-gradient(120deg,#17130c,#0b0b0b);border-top:1px solid #3a2d19;border-bottom:1px solid #3a2d19}
+.booking-box{max-width:620px;margin:auto}
+.booking .section-head{margin-bottom:28px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:.8rem;color:var(--muted);margin-bottom:5px}
+.full{grid-column:1/-1}
+input,select{width:100%;padding:13px;background:#0b0b0b;border:1px solid #3a2d19;color:var(--text);border-radius:3px;font:1rem Arial;color-scheme:dark}
+input:focus,select:focus{border-color:var(--gold);outline:none}
+form .btn{width:100%;padding:16px}
+#form-msg{grid-column:1/-1;font-size:.85rem;color:#e8a0a0;min-height:1.2em}
+.note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.contact-card{background:var(--panel);border:1px solid var(--line);padding:28px}
+.contact-card h3{font:1.35rem Georgia;color:var(--gold2);margin-bottom:12px}
+.contact-card p{color:var(--muted);margin:5px 0}
+.map{margin-top:25px;border:1px solid #4c3b20;height:340px}
+.map iframe{width:100%;height:100%;border:0;display:block}
+footer{border-top:1px solid #29231a;padding:28px 0;color:var(--muted);font-size:.82rem}
+.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:15;width:58px;height:58px;border-radius:50%;background:var(--gold);color:#100e09;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 22px rgba(0,0,0,.6);transition:.2s}
+.float-wa:hover{background:var(--gold2);transform:scale(1.07)}
+.float-wa svg{width:28px;height:28px;fill:currentColor}
+.menu-toggle{display:none;background:none;border:1px solid #4c3b20;color:var(--gold2);padding:8px 14px;border-radius:3px;font:.85rem Arial;cursor:pointer}
+@media(max-width:760px){
+ .menu-toggle{display:block}.nav{height:68px}
+ nav{display:none;position:absolute;top:68px;left:0;right:0;background:#0b0b0b;border-bottom:1px solid #29231a;flex-direction:column;gap:0;padding:8px 5%;align-items:stretch}
+ nav.open{display:flex}
+ nav a{padding:15px 0;border-bottom:1px solid #1c1812;font-size:1rem}
+ nav a.btn{margin:14px 0 6px;padding:14px}
+ html{scroll-padding-top:68px}
+ .hero{min-height:590px}.hero-bg{object-position:62% center}.hero-content{padding:75px 0}
+ section{padding:65px 0}.about-grid,.contact-grid{grid-template-columns:1fr;gap:28px}
+ .about-photo{height:310px}.about-inset{right:8px;height:120px}.split{grid-template-columns:1fr;gap:28px}.split-img,.split-img.right{min-height:0;height:230px;order:0}.service-grid{grid-template-columns:1fr 1fr}
+ .gallery-grid{grid-template-columns:1fr 1fr}.gallery-grid img{height:200px}
+ .pillars{grid-template-columns:1fr}.map{height:280px}.hours-card{padding:10px 18px 22px}
+}
+@media(max-width:440px){.service-grid{grid-template-columns:1fr}form{grid-template-columns:1fr}.actions .btn{width:100%}.lb-prev{left:6px}.lb-next{right:6px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="logo" href="#inicio">Barbearia de Fulano<span>Ouro Branco · RN</span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu">
+   <a href="#sobre">A barbearia</a><a href="#servicos">Serviços</a><a href="#galeria">Galeria</a><a href="#horarios">Horários</a><a href="#contato">Contato</a>
+   <a class="btn small" href="#agendar">Agendar</a>
+  </nav>
+ </div>
+</header>
+<main>
+ <section class="hero" id="inicio">
+  <img class="hero-bg" id="img-hero" alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%201200%20800'%3E%3Cdefs%3E%3CradialGradient%20id%3D'r'%20cx%3D'.5'%20cy%3D'.4'%20r%3D'.75'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%233a2b12'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23090909'%2F%3E%3C%2FradialGradient%3E%3ClinearGradient%20id%3D'gd'%20gradientUnits%3D'userSpaceOnUse'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1200'%20y2%3D'800'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%23e7cc8a'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23a07c38'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D'1200'%20height%3D'800'%20fill%3D'url(%23r)'%2F%3E%3Cg%20fill%3D'none'%20stroke%3D'url(%23gd)'%20stroke-width%3D'6'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M160%200V150'%2F%3E%3Cpath%20d%3D'M115%20215Q160%20120%20205%20215Z'%2F%3E%3Ccircle%20cx%3D'160'%20cy%3D'232'%20r%3D'95'%20fill%3D'%23c9a45c'%20stroke%3D'none'%20opacity%3D'.1'%2F%3E%3Cpath%20d%3D'M380%200V150'%2F%3E%3Cpath%20d%3D'M335%20215Q380%20120%20425%20215Z'%2F%3E%3Ccircle%20cx%3D'380'%20cy%3D'232'%20r%3D'95'%20fill%3D'%23c9a45c'%20stroke%3D'none'%20opacity%3D'.1'%2F%3E%3Cpath%20d%3D'M820%200V150'%2F%3E%3Cpath%20d%3D'M775%20215Q820%20120%20865%20215Z'%2F%3E%3Ccircle%20cx%3D'820'%20cy%3D'232'%20r%3D'95'%20fill%3D'%23c9a45c'%20stroke%3D'none'%20opacity%3D'.1'%2F%3E%3Cpath%20d%3D'M1040%200V150'%2F%3E%3Cpath%20d%3D'M995%20215Q1040%20120%201085%20215Z'%2F%3E%3Ccircle%20cx%3D'1040'%20cy%3D'232'%20r%3D'95'%20fill%3D'%23c9a45c'%20stroke%3D'none'%20opacity%3D'.1'%2F%3E%3Cpath%20d%3D'M450%20500V330A150%20150%200%200%201%20750%20330V500Z'%2F%3E%3Cpath%20d%3D'M540%20650V550Q540%20515%20575%20515H625Q660%20515%20660%20550V650Z'%2F%3E%3Crect%20x%3D'500'%20y%3D'650'%20width%3D'200'%20height%3D'36'%20rx%3D'12'%2F%3E%3Cpath%20d%3D'M600%20686V730M530%20735H670'%2F%3E%3C%2Fg%3E%3Ctext%20x%3D'600'%20y%3D'775'%20fill%3D'%23e7cc8a'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'32'%20text-anchor%3D'middle'%3E%3C%2Ftext%3E%3C%2Fsvg%3E" fetchpriority="high">
+  <div class="container hero-content">
+   <div class="eyebrow">Estilo • Precisão • Personalidade</div>
+   <h1>Mais que um corte.<br><em>Uma experiência.</em></h1>
+   <p>Seu estilo merece atenção aos detalhes. Um espaço pensado para quem valoriza cuidado, confiança e personalidade.</p>
+   <div class="actions"><a class="btn" href="#agendar">AGENDAR HORÁRIO</a><a class="btn outline" href="#servicos">VER SERVIÇOS</a></div>
+   <div class="hero-info"><span><b>Local:</b> Rua João José da Costa, 33 – Ouro Branco, RN</span><span><b>WhatsApp:</b> <span id="hero-phone"></span></span></div>
+  </div>
+ </section>
+
+ <section id="sobre">
+  <div class="container about-grid">
+   <div class="about-media"><img class="about-photo" id="img-about" alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%201200%20800'%3E%3Cdefs%3E%3CradialGradient%20id%3D'r'%20cx%3D'.5'%20cy%3D'.4'%20r%3D'.75'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%233a2b12'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23090909'%2F%3E%3C%2FradialGradient%3E%3ClinearGradient%20id%3D'gd'%20gradientUnits%3D'userSpaceOnUse'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1200'%20y2%3D'800'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%23e7cc8a'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23a07c38'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D'1200'%20height%3D'800'%20fill%3D'url(%23r)'%2F%3E%3Cg%20fill%3D'none'%20stroke%3D'url(%23gd)'%20stroke-width%3D'6'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M160%200V150'%2F%3E%3Cpath%20d%3D'M115%20215Q160%20120%20205%20215Z'%2F%3E%3Ccircle%20cx%3D'160'%20cy%3D'232'%20r%3D'95'%20fill%3D'%23c9a45c'%20stroke%3D'none'%20opacity%3D'.1'%2F%3E%3Cpath%20d%3D'M380%200V150'%2F%3E%3Cpath%20d%3D'M335%20215Q380%20120%20425%20215Z'%2F%3E%3Ccircle%20cx%3D'380'%20cy%3D'232'%20r%3D'95'%20fill%3D'%23c9a45c'%20stroke%3D'none'%20opacity%3D'.1'%2F%3E%3Cpath%20d%3D'M820%200V150'%2F%3E%3Cpath%20d%3D'M775%20215Q820%20120%20865%20215Z'%2F%3E%3Ccircle%20cx%3D'820'%20cy%3D'232'%20r%3D'95'%20fill%3D'%23c9a45c'%20stroke%3D'none'%20opacity%3D'.1'%2F%3E%3Cpath%20d%3D'M1040%200V150'%2F%3E%3Cpath%20d%3D'M995%20215Q1040%20120%201085%20215Z'%2F%3E%3Ccircle%20cx%3D'1040'%20cy%3D'232'%20r%3D'95'%20fill%3D'%23c9a45c'%20stroke%3D'none'%20opacity%3D'.1'%2F%3E%3Cpath%20d%3D'M450%20500V330A150%20150%200%200%201%20750%20330V500Z'%2F%3E%3Cpath%20d%3D'M540%20650V550Q540%20515%20575%20515H625Q660%20515%20660%20550V650Z'%2F%3E%3Crect%20x%3D'500'%20y%3D'650'%20width%3D'200'%20height%3D'36'%20rx%3D'12'%2F%3E%3Cpath%20d%3D'M600%20686V730M530%20735H670'%2F%3E%3C%2Fg%3E%3Ctext%20x%3D'600'%20y%3D'775'%20fill%3D'%23e7cc8a'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'32'%20text-anchor%3D'middle'%3E%3C%2Ftext%3E%3C%2Fsvg%3E"><img class="about-inset" id="img-inset" alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%201200%20800'%3E%3Cdefs%3E%3CradialGradient%20id%3D'r'%20cx%3D'.5'%20cy%3D'.4'%20r%3D'.75'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%233a2b12'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23090909'%2F%3E%3C%2FradialGradient%3E%3ClinearGradient%20id%3D'gd'%20gradientUnits%3D'userSpaceOnUse'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1200'%20y2%3D'800'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%23e7cc8a'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23a07c38'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D'1200'%20height%3D'800'%20fill%3D'url(%23r)'%2F%3E%3Cg%20fill%3D'none'%20stroke%3D'url(%23gd)'%20stroke-width%3D'6'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Ccircle%20cx%3D'520'%20cy%3D'500'%20r%3D'52'%2F%3E%3Ccircle%20cx%3D'680'%20cy%3D'500'%20r%3D'52'%2F%3E%3Cpath%20d%3D'M545%20455L720%20200M655%20455L480%20200'%2F%3E%3Crect%20x%3D'140'%20y%3D'590'%20width%3D'320'%20height%3D'40'%20rx%3D'8'%2F%3E%3Cpath%20d%3D'M160%20630V670M180%20630V670M200%20630V670M220%20630V670M240%20630V670M260%20630V670M280%20630V670M300%20630V670M320%20630V670M340%20630V670M360%20630V670M380%20630V670M400%20630V670M420%20630V670M440%20630V670'%2F%3E%3Cpath%20d%3D'M760%20640H980L1010%20600H790Z'%2F%3E%3Crect%20x%3D'1010'%20y%3D'590'%20width%3D'150'%20height%3D'34'%20rx%3D'17'%2F%3E%3C%2Fg%3E%3Ctext%20x%3D'600'%20y%3D'775'%20fill%3D'%23e7cc8a'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'32'%20text-anchor%3D'middle'%3E%3C%2Ftext%3E%3C%2Fsvg%3E"></div>
+   <div class="about-copy"><div class="eyebrow">Nossa essência</div><h2>Tradição no cuidado.<br><em>Estilo em cada detalhe.</em></h2><div class="gold-line"></div>
+    <p>A Barbearia de Fulano reúne atendimento próximo, ambiente acolhedor e atenção ao estilo de cada cliente. Aqui, o corte é feito com calma, técnica e cuidado com o acabamento.</p>
+    <p>Em Ouro Branco, somos o lugar para sair com o visual alinhado e a confiança em dia.</p>
+    <div class="pillars"><div><strong>Precisão</strong>Cortes e contornos bem definidos</div><div><strong>Cuidado</strong>Atendimento com atenção</div><div><strong>Estilo</strong>Visual que combina com você</div></div>
+   </div>
+  </div>
+ </section>
+
+ <section class="services" id="servicos">
+  <div class="container">
+   <div class="section-head"><div class="eyebrow">O que fazemos</div><h2>Serviços e preços</h2><p>Escolha o serviço e agende direto, sem complicação.</p></div>
+   <div class="service-grid" id="service-grid"></div>
+   <p class="price-note" id="price-note" hidden>Valores em atualização. Confirme o preço final pelo WhatsApp.</p>
+  </div>
+ </section>
+
+ <section id="galeria">
+  <div class="container">
+   <div class="section-head"><div class="eyebrow">Inspirações</div><h2>Galeria</h2><p>Cortes, ambiente e resultados. Toque em uma foto para ampliar.</p></div>
+   <div class="tabs" id="tabs" role="group" aria-label="Filtrar galeria"></div>
+   <div class="gallery-grid" id="gallery"></div>
+   <p class="price-note">Imagens ilustrativas de bancos de imagens. Não são registros reais da barbearia.</p>
+  </div>
+ </section>
+
+ <section class="services" id="horarios">
+  <div class="container split">
+   <img class="split-img" id="img-hours" alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%201200%20800'%3E%3Cdefs%3E%3CradialGradient%20id%3D'r'%20cx%3D'.5'%20cy%3D'.4'%20r%3D'.75'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%233a2b12'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23090909'%2F%3E%3C%2FradialGradient%3E%3ClinearGradient%20id%3D'gd'%20gradientUnits%3D'userSpaceOnUse'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1200'%20y2%3D'800'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%23e7cc8a'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23a07c38'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D'1200'%20height%3D'800'%20fill%3D'url(%23r)'%2F%3E%3Cg%20fill%3D'none'%20stroke%3D'url(%23gd)'%20stroke-width%3D'6'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3CclipPath%20id%3D'c'%3E%3Crect%20x%3D'540'%20y%3D'190'%20width%3D'120'%20height%3D'440'%20rx%3D'60'%2F%3E%3C%2FclipPath%3E%3Crect%20x%3D'540'%20y%3D'190'%20width%3D'120'%20height%3D'440'%20rx%3D'60'%2F%3E%3Cg%20clip-path%3D'url(%23c)'%20stroke-width%3D'22'%3E%3Cpath%20d%3D'M520%20230L680%20150M520%20285L680%20205M520%20340L680%20260M520%20395L680%20315M520%20450L680%20370M520%20505L680%20425M520%20560L680%20480M520%20615L680%20535M520%20670L680%20590'%2F%3E%3C%2Fg%3E%3Crect%20x%3D'525'%20y%3D'160'%20width%3D'150'%20height%3D'34'%20rx%3D'10'%2F%3E%3Crect%20x%3D'525'%20y%3D'626'%20width%3D'150'%20height%3D'34'%20rx%3D'10'%2F%3E%3C%2Fg%3E%3Ctext%20x%3D'600'%20y%3D'775'%20fill%3D'%23e7cc8a'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'32'%20text-anchor%3D'middle'%3E%3C%2Ftext%3E%3C%2Fsvg%3E">
+   <div>
+   <div class="section-head"><div class="eyebrow">Atendimento</div><h2>Dias e horários</h2></div>
+   <div class="hours-card">
+    <div class="status"><span id="status"></span></div>
+    <div id="hours-list"></div>
+    <a class="btn" href="#agendar">AGENDAR HORÁRIO</a>
+   </div>
+   </div>
+  </div>
+ </section>
+
+ <section class="booking" id="agendar">
+  <div class="container split">
+   <img class="split-img right" id="img-booking" alt="" src="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%201200%20800'%3E%3Cdefs%3E%3CradialGradient%20id%3D'r'%20cx%3D'.5'%20cy%3D'.4'%20r%3D'.75'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%233a2b12'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23090909'%2F%3E%3C%2FradialGradient%3E%3ClinearGradient%20id%3D'gd'%20gradientUnits%3D'userSpaceOnUse'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1200'%20y2%3D'800'%3E%3Cstop%20offset%3D'0'%20stop-color%3D'%23e7cc8a'%2F%3E%3Cstop%20offset%3D'1'%20stop-color%3D'%23a07c38'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D'1200'%20height%3D'800'%20fill%3D'url(%23r)'%2F%3E%3Cg%20fill%3D'none'%20stroke%3D'url(%23gd)'%20stroke-width%3D'6'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%3E%3Ccircle%20cx%3D'520'%20cy%3D'500'%20r%3D'52'%2F%3E%3Ccircle%20cx%3D'680'%20cy%3D'500'%20r%3D'52'%2F%3E%3Cpath%20d%3D'M545%20455L720%20200M655%20455L480%20200'%2F%3E%3Crect%20x%3D'140'%20y%3D'590'%20width%3D'320'%20height%3D'40'%20rx%3D'8'%2F%3E%3Cpath%20d%3D'M160%20630V670M180%20630V670M200%20630V670M220%20630V670M240%20630V670M260%20630V670M280%20630V670M300%20630V670M320%20630V670M340%20630V670M360%20630V670M380%20630V670M400%20630V670M420%20630V670M440%20630V670'%2F%3E%3Cpath%20d%3D'M760%20640H980L1010%20600H790Z'%2F%3E%3Crect%20x%3D'1010'%20y%3D'590'%20width%3D'150'%20height%3D'34'%20rx%3D'17'%2F%3E%3C%2Fg%3E%3Ctext%20x%3D'600'%20y%3D'775'%20fill%3D'%23e7cc8a'%20font-family%3D'Georgia%2Cserif'%20font-size%3D'32'%20text-anchor%3D'middle'%3E%3C%2Ftext%3E%3C%2Fsvg%3E">
+   <div class="booking-box">
+   <div class="section-head"><div class="eyebrow">Seu próximo visual começa aqui</div><h2>Reserve seu horário</h2><p>Preencha os dados e envie pelo WhatsApp. A barbearia confirma a disponibilidade com você.</p></div>
+   <form id="booking-form" novalidate>
+    <div class="full"><label for="nome">Seu nome</label><input id="nome" required autocomplete="name" placeholder="Como podemos te chamar?"></div>
+    <div class="full"><label for="servico">Serviço desejado</label><select id="servico" required></select></div>
+    <div><label for="data">Data</label><input id="data" type="date" required></div>
+    <div><label for="horario">Horário</label><select id="horario" required disabled><option value="">Escolha a data primeiro</option></select></div>
+    <p id="form-msg" role="alert"></p>
+    <div class="full"><button class="btn" type="submit">ENVIAR PELO WHATSAPP</button></div>
+   </form>
+   <p class="note">Isto é um pedido de agendamento: o horário só fica reservado após a confirmação da barbearia pelo WhatsApp.</p>
+   </div>
+  </div>
+ </section>
+
+ <section id="contato">
+  <div class="container"><div class="section-head"><div class="eyebrow">Estamos por aqui</div><h2>Contato e localização</h2></div>
+   <div class="contact-grid">
+    <div class="contact-card"><h3>Fale conosco</h3><p>WhatsApp: <span id="phone-label"></span></p><p>Horários de atendimento na seção acima.</p><p style="margin-top:18px"><a class="btn" href="#" id="whats-contact" target="_blank" rel="noopener">CHAMAR NO WHATSAPP</a></p></div>
+    <div class="contact-card"><h3>Como chegar</h3><p>Rua João José da Costa, nº 33</p><p>Ouro Branco – RN</p><p style="margin-top:18px"><a class="btn outline" href="#" id="maps-link" target="_blank" rel="noopener">ABRIR NO GOOGLE MAPS</a></p></div>
+   </div>
+   <div class="map"><iframe id="map-frame" title="Localização da Barbearia de Fulano no Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="container footer-row"><span>© <span id="year"></span> Barbearia de Fulano. Todos os direitos reservados.</span><span>Rua João José da Costa, 33 · Ouro Branco – RN</span></div></footer>
+
+<a class="float-wa" id="float-wa" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+ <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.2 2 11.5c0 2 .7 3.9 1.8 5.4L2 22l5.3-1.7c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.2 10-9.5S17.5 2 12 2z"/></svg>
+</a>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+ <button class="lb-btn lb-close" id="lb-close" aria-label="Fechar">×</button>
+ <button class="lb-btn lb-prev" id="lb-prev" aria-label="Foto anterior">‹</button>
+ <button class="lb-btn lb-next" id="lb-next" aria-label="Próxima foto">›</button>
+ <img id="lb-img" alt=""><p id="lb-cap"></p>
+</div>
+
+<script>
+/* =====================================================================
+   CONFIGURAÇÃO — edite apenas este bloco para atualizar o site
+   ===================================================================== */
+const BARBERSHOP = {
+  name: "Barbearia de Fulano",
+  whatsapp: "5584987653435",            // país + DDD + número, só dígitos
+  address: "Rua João José da Costa, 33, Ouro Branco, RN",
+  mapsUrl: "",                          // opcional: link "Compartilhar" do Google Maps
+
+  /* PREÇOS: troque null pelo valor numérico. Ex.: price: 35  →  "R$ 35,00"
+     Enquanto for null, o site mostra "R$ --,--" e um aviso de valores em atualização. */
+  services: [
+    {name: "Corte masculino", desc: "Corte personalizado, alinhado ao seu estilo.", price: 25.00},
+    {name: "Barba",           desc: "Acabamento cuidadoso para valorizar seu visual.", price: 15.00},
+    {name: "Corte + barba",   desc: "Uma experiência completa de cuidado.", price: 35.00},
+    {name: "Degradê",         desc: "Transição precisa e acabamento detalhado.", price: 20.00},
+    {name: "Sobrancelha",     desc: "Acabamento discreto e bem definido.", price: 20.00},
+    {name: "Acabamento",      desc: "Manutenção do corte e dos contornos.", price: 20.00}
+  ],
+
+  /* HORÁRIOS: ATENÇÃO — valores de EXEMPLO, confirme com o dono antes de publicar.
+     Cada dia tem uma lista de períodos [abre, fecha] no formato "HH:MM".
+     Dois períodos (pausa de almoço): [["09:00","12:00"],["14:00","19:00"]]
+     Dia fechado: periods: []   |   A ordem abaixo segue Date.getDay() (0 = domingo). */
+  slotMinutes: 60,                      // duração de cada horário oferecido no agendamento
+  hours: [
+    {day: "Domingo",       periods: []},
+    {day: "Segunda-feira", periods: [["09:00","19:00"]]},
+    {day: "Terça-feira",   periods: [["09:00","19:00"]]},
+    {day: "Quarta-feira",  periods: [["09:00","19:00"]]},
+    {day: "Quinta-feira",  periods: [["09:00","19:00"]]},
+    {day: "Sexta-feira",   periods: [["09:00","19:00"]]},
+    {day: "Sábado",        periods: [["08:00","17:00"]]}
+  ],
+
+  /* GALERIA (FOTOS FICTÍCIAS DE EXEMPLO — banco de imagens Unsplash).
+     cat = "Cortes", "Ambiente" ou "Resultados". Para usar fotos reais, troque o src
+     por um arquivo da sua pasta, ex.: src: "fotos/corte1.jpg".
+     Se uma foto não carregar, o site mostra automaticamente uma imagem ilustrativa no lugar. */
+  gallery: [
+    {cat: "Ambiente", alt: "Salão da barbearia", src: "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=80"},
+    {cat: "Cortes", alt: "Corte clássico na tesoura", src: "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=80"},
+    {cat: "Resultados", alt: "Corte finalizado", src: "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=900&q=80"},
+    {cat: "Ambiente", alt: "Cadeira de barbeiro", src: "https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=900&q=80"},
+    {cat: "Cortes", alt: "Degradê na navalha", src: "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=80"},
+    {cat: "Resultados", alt: "Barba com acabamento", src: "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=900&q=80"},
+    {cat: "Ambiente", alt: "Espelho e bancada", src: "https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=900&q=80"},
+    {cat: "Cortes", alt: "Corte social", src: "https://images.unsplash.com/photo-1532710093739-9470acff878f?auto=format&fit=crop&w=900&q=80"},
+    {cat: "Resultados", alt: "Visual renovado", src: "https://images.unsplash.com/photo-1567894340315-735d7c361db0?auto=format&fit=crop&w=900&q=80"}
+  ]
+};
+
+/* IMAGENS ILUSTRATIVAS (Unsplash). Cada área tem uma lista de fotos tentadas em ordem;
+   se nenhuma carregar, o site usa uma ilustração preta e dourada (nunca fica espaço vazio).
+   Para usar fotos reais, coloque o arquivo na pasta do site, ex.: src: ["fotos/fachada.jpg"] */
+const unsplash = (id, w) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=85`;
+const IMAGES = {
+  hero:    {src: [unsplash("1503951914875-452162b0f3f1", 1800), unsplash("1621605815971-fbc98d665033", 1800)], scene: "interior", alt: ""},
+  about:   {src: [unsplash("1621605815971-fbc98d665033", 1000), unsplash("1605497788044-5a32c7078486", 1000)], scene: "interior", alt: "Imagem ilustrativa: interior de uma barbearia elegante"},
+  inset:   {src: [unsplash("1585747860715-2ba37e788b70", 700), unsplash("1622286342621-4bd786c2447c", 700)], scene: "tools", alt: "Imagem ilustrativa: acabamento de barba"},
+  hours:   {src: [unsplash("1605497788044-5a32c7078486", 1000), unsplash("1517832606299-7ae9b720a186", 1000)], scene: "pole", alt: "Imagem ilustrativa: cadeira de barbeiro"},
+  booking: {src: [unsplash("1599351431202-1e0f0137899a", 1000), unsplash("1532710093739-9470acff878f", 1000)], scene: "tools", alt: "Imagem ilustrativa: corte masculino finalizado"}
+};
+
+/* =====================================================================
+   CÓDIGO DO SITE
+   ===================================================================== */
+const B = BARBERSHOP, $ = id => document.getElementById(id);
+const pad = n => String(n).padStart(2, "0");
+const toMin = t => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
+const toStr = m => pad(Math.floor(m / 60)) + ":" + pad(m % 60);
+const money = v => "R$ " + Number(v).toFixed(2).replace(".", ",");
+const hasPrice = p => p !== null && p !== undefined && p !== "";
+const wa = msg => "https://wa.me/" + B.whatsapp + "?text=" + encodeURIComponent(msg);
+const phone = (() => { const d = B.whatsapp.replace(/^55/, ""); return `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}`; })();
+const mapsQ = encodeURIComponent(B.address);
+
+/* Dados principais */
+$("year").textContent = new Date().getFullYear();
+$("phone-label").textContent = phone;
+$("hero-phone").textContent = phone;
+$("whats-contact").href = wa("Olá! Gostaria de mais informações sobre a barbearia.");
+$("float-wa").href = wa("Olá! Gostaria de agendar um horário na barbearia.");
+$("maps-link").href = B.mapsUrl || "https://www.google.com/maps/search/?api=1&query=" + mapsQ;
+$("map-frame").src = "https://maps.google.com/maps?q=" + mapsQ + "&z=16&output=embed";
+
+/* Serviços e preços */
+B.services.forEach(s => {
+  const a = document.createElement("article"); a.className = "service";
+  a.innerHTML = '<h3></h3><p></p><div class="service-foot"><span class="price"></span><a class="link" href="#agendar">Agendar</a></div>';
+  a.querySelector("h3").textContent = s.name;
+  a.querySelector("p").textContent = s.desc;
+  a.querySelector(".price").textContent = hasPrice(s.price) ? money(s.price) : "R$ --,--";
+  a.querySelector(".link").onclick = () => { $("servico").value = s.name; };
+  $("service-grid").appendChild(a);
+  $("servico").add(new Option(s.name + (hasPrice(s.price) ? " — " + money(s.price) : ""), s.name));
+});
+$("price-note").hidden = B.services.every(s => hasPrice(s.price));
+
+/* Galeria com filtros e visualização ampliada */
+const KIND = {Ambiente: "interior", Cortes: "tools", Resultados: "pole"};
+function scene(kind, label = "") {
+  const lamp = x => `<path d='M${x} 0V150'/><path d='M${x-45} 215Q${x} 120 ${x+45} 215Z'/><circle cx='${x}' cy='232' r='95' fill='#c9a45c' stroke='none' opacity='.1'/>`;
+  const teeth = Array.from({length: 15}, (_, i) => `M${160 + i * 20} 630V670`).join("");
+  const stripes = Array.from({length: 9}, (_, i) => `M520 ${230 + i * 55}L680 ${150 + i * 55}`).join("");
+  const art = {
+    interior: [160, 380, 820, 1040].map(lamp).join("") + "<path d='M450 500V330A150 150 0 0 1 750 330V500Z'/><path d='M540 650V550Q540 515 575 515H625Q660 515 660 550V650Z'/><rect x='500' y='650' width='200' height='36' rx='12'/><path d='M600 686V730M530 735H670'/>",
+    tools: "<circle cx='520' cy='500' r='52'/><circle cx='680' cy='500' r='52'/><path d='M545 455L720 200M655 455L480 200'/><rect x='140' y='590' width='320' height='40' rx='8'/><path d='" + teeth + "'/><path d='M760 640H980L1010 600H790Z'/><rect x='1010' y='590' width='150' height='34' rx='17'/>",
+    pole: "<clipPath id='c'><rect x='540' y='190' width='120' height='440' rx='60'/></clipPath><rect x='540' y='190' width='120' height='440' rx='60'/><g clip-path='url(#c)' stroke-width='22'><path d='" + stripes + "'/></g><rect x='525' y='160' width='150' height='34' rx='10'/><rect x='525' y='626' width='150' height='34' rx='10'/>"
+  }[kind] || "";
+  const t = String(label).replace(/&/g, "&amp;").replace(/</g, "&lt;");
+  return "data:image/svg+xml," + encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 800'><defs><radialGradient id='r' cx='.5' cy='.4' r='.75'><stop offset='0' stop-color='#3a2b12'/><stop offset='1' stop-color='#090909'/></radialGradient><linearGradient id='gd' gradientUnits='userSpaceOnUse' x1='0' y1='0' x2='1200' y2='800'><stop offset='0' stop-color='#e7cc8a'/><stop offset='1' stop-color='#a07c38'/></linearGradient></defs><rect width='1200' height='800' fill='url(#r)'/><g fill='none' stroke='url(#gd)' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'>" + art + "</g><text x='600' y='775' fill='#e7cc8a' font-family='Georgia,serif' font-size='32' text-anchor='middle'>" + t + "</text></svg>");
+}
+function setImg(id, cfg) {
+  const el = $(id), list = [...cfg.src];
+  el.alt = cfg.alt;
+  if (!el.getAttribute("src")) el.src = scene(cfg.scene);
+  const tryNext = () => {
+    if (!list.length) return;
+    const url = list.shift(), probe = new Image();
+    probe.onload = () => { el.src = url; };
+    probe.onerror = tryNext;
+    probe.src = url;
+  };
+  tryNext();
+}
+setImg("img-hero", IMAGES.hero); setImg("img-about", IMAGES.about); setImg("img-inset", IMAGES.inset);
+setImg("img-hours", IMAGES.hours); setImg("img-booking", IMAGES.booking);
+let filter = "Todos", shown = [], cur = 0, lastFocus = null;
+const lb = $("lightbox");
+function drawGallery() {
+  const box = $("gallery"); box.innerHTML = "";
+  shown = B.gallery.filter(g => !g.broken && (filter === "Todos" || g.cat === filter));
+  shown.forEach((g, i) => {
+    const b = document.createElement("button"); b.setAttribute("aria-label", "Ampliar: " + g.alt);
+    const img = new Image(); img.src = g.src; img.alt = g.alt; img.loading = "lazy";
+    const cap = document.createElement("span"); cap.textContent = g.cat;
+    b.append(img, cap); b.onclick = () => openLb(i); box.appendChild(b);
+  });
+}
+function drawTabs() {
+  const tabs = $("tabs"); tabs.innerHTML = "";
+  ["Todos", ...new Set(B.gallery.map(g => g.cat))].forEach(c => {
+    const t = document.createElement("button"); t.className = "tab"; t.textContent = c;
+    t.setAttribute("aria-pressed", c === filter);
+    t.onclick = () => { filter = c; drawTabs(); drawGallery(); };
+    tabs.appendChild(t);
+  });
+}
+function showLb() {
+  const g = shown[cur]; if (!g) return;
+  $("lb-img").src = g.src; $("lb-img").alt = g.alt;
+  $("lb-cap").textContent = g.alt + "  (" + (cur + 1) + "/" + shown.length + ")";
+}
+function openLb(i) { cur = i; lastFocus = document.activeElement; showLb(); lb.classList.add("open"); $("lb-close").focus(); }
+function closeLb() { lb.classList.remove("open"); if (lastFocus) lastFocus.focus(); }
+function step(d) { cur = (cur + d + shown.length) % shown.length; showLb(); }
+$("lb-close").onclick = closeLb; $("lb-prev").onclick = () => step(-1); $("lb-next").onclick = () => step(1);
+lb.onclick = e => { if (e.target === lb) closeLb(); };
+document.addEventListener("keydown", e => {
+  if (!lb.classList.contains("open")) return;
+  if (e.key === "Escape") closeLb(); if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1);
+});
+let sx = 0;
+lb.addEventListener("touchstart", e => { sx = e.touches[0].clientX; }, {passive: true});
+lb.addEventListener("touchend", e => { const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1); });
+B.gallery.forEach(g => {
+  const photo = g.src; g.src = scene(KIND[g.cat] || "tools", g.alt);
+  const probe = new Image(); probe.onload = () => { g.src = photo; drawGallery(); }; probe.src = photo;
+});
+drawTabs(); drawGallery();
+
+/* Horários de funcionamento */
+const periodsText = p => p.length ? p.map(([a, b]) => a + " às " + b).join("  e  ") : "";
+function drawHours() {
+  const today = new Date().getDay(), list = $("hours-list"); list.innerHTML = "";
+  [1, 2, 3, 4, 5, 6, 0].forEach(d => {
+    const h = B.hours[d], row = document.createElement("div");
+    row.className = "hours-row" + (d === today ? " today" : "");
+    const name = document.createElement("b"); name.textContent = h.day; name.style.fontWeight = d === today ? "bold" : "normal";
+    const val = document.createElement("span"); val.textContent = periodsText(h.periods) || "Fechado";
+    if (!h.periods.length) val.className = "closed";
+    row.append(name, val); list.appendChild(row);
+  });
+  const n = new Date(), mins = n.getHours() * 60 + n.getMinutes();
+  const open = B.hours[today].periods.some(([a, b]) => mins >= toMin(a) && mins < toMin(b));
+  const st = $("status"); st.textContent = open ? "Aberto agora" : "Fechado no momento"; st.className = open ? "on" : "";
+}
+drawHours();
+
+/* Agendamento: horários disponíveis conforme o dia escolhido */
+const parseDate = v => { const [y, m, d] = v.split("-").map(Number); return new Date(y, m - 1, d); };
+const msg = $("form-msg"), sel = $("horario");
+function slotsFor(date) {
+  const now = new Date(), isToday = date.toDateString() === now.toDateString(), nowMin = now.getHours() * 60 + now.getMinutes();
+  const out = [];
+  B.hours[date.getDay()].periods.forEach(([a, b]) => {
+    for (let t = toMin(a); t + B.slotMinutes <= toMin(b); t += B.slotMinutes) if (!isToday || t > nowMin) out.push(toStr(t));
+  });
+  return out;
+}
+function fillTimes() {
+  msg.textContent = ""; sel.innerHTML = ""; sel.disabled = true;
+  if (!$("data").value) { sel.add(new Option("Escolha a data primeiro", "")); return; }
+  const date = parseDate($("data").value), h = B.hours[date.getDay()];
+  if (!h.periods.length) { sel.add(new Option("Fechado neste dia", "")); msg.textContent = "A barbearia não atende em " + h.day.toLowerCase() + ". Escolha outra data."; return; }
+  const slots = slotsFor(date);
+  if (!slots.length) { sel.add(new Option("Sem horários", "")); msg.textContent = "Não há mais horários nesta data. Escolha outro dia."; return; }
+  sel.add(new Option("Selecione o horário", "")); slots.forEach(s => sel.add(new Option(s, s))); sel.disabled = false;
+}
+const hoje = new Date(); hoje.setMinutes(hoje.getMinutes() - hoje.getTimezoneOffset());
+$("data").min = hoje.toISOString().slice(0, 10);
+$("data").addEventListener("change", fillTimes);
+
+$("booking-form").addEventListener("submit", e => {
+  e.preventDefault();
+  const nome = $("nome").value.trim(), serv = $("servico").value, data = $("data").value, hora = sel.value;
+  if (!nome) { msg.textContent = "Informe seu nome."; $("nome").focus(); return; }
+  if (!serv) { msg.textContent = "Escolha o serviço desejado."; return; }
+  if (!data) { msg.textContent = "Escolha a data."; $("data").focus(); return; }
+  if (!hora) { msg.textContent = "Escolha um horário disponível."; return; }
+  const d = parseDate(data), s = B.services.find(x => x.name === serv);
+  const lines = [
+    "*Solicitação de agendamento*", "",
+    "*Nome:* " + nome,
+    "*Serviço:* " + serv + (s && hasPrice(s.price) ? " (" + money(s.price) + ")" : ""),
+    "*Data:* " + B.hours[d.getDay()].day + ", " + pad(d.getDate()) + "/" + pad(d.getMonth() + 1) + "/" + d.getFullYear(),
+    "*Horário:* " + hora, "",
+    "Poderia confirmar a disponibilidade? Obrigado!"
+  ];
+  msg.textContent = "";
+  window.open(wa(lines.join("\n")), "_blank", "noopener");
+});
+
+/* Menu mobile */
+const menu = $("menu"), tg = $("menu-toggle");
+tg.onclick = () => { const o = menu.classList.toggle("open"); tg.setAttribute("aria-expanded", o); };
+menu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => { menu.classList.remove("open"); tg.setAttribute("aria-expanded", false); }));
+</script>
+</body>
+</html>
